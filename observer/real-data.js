@@ -5,16 +5,16 @@ window.PROTOTYPE = {
     "prototype": false,
     "publicOutput": true,
     "production": {
-      "id": "2026-11-28-ca61dd46fd2e",
-      "compiledAt": "2026-11-28T09:02:41+09:00",
-      "cutoff": "2026-11-27T08:02:53+08:00",
-      "windowStart": "2026-11-25",
-      "windowEnd": "2026-11-27",
-      "researchCutoff": "2026-11-27T08:02:53+08:00",
-      "sourceDiscoveryCutoff": "2026-11-27T08:02:53+08:00",
+      "id": "2026-11-30-9dc7354c607e",
+      "compiledAt": "2026-11-30T09:33:48+09:00",
+      "cutoff": "2026-11-30T08:20:35+08:00",
+      "windowStart": "2026-11-26",
+      "windowEnd": "2026-11-30",
+      "researchCutoff": "2026-11-30T08:20:35+08:00",
+      "sourceDiscoveryCutoff": "2026-11-30T08:20:35+08:00",
       "coverageNote": "本轮仍有事项未完成研究或核查；来源覆盖存在缺口，不代表全量更新。区域来源有限；私募主体变化前后证据仍待核实。",
       "updateIds": [
-        "production-3f38cd0a855e911279f80873"
+        "production-332b2d5981a49dfbaa98d4d5"
       ],
       "status": "public",
       "publicUrl": "https://refrain97.github.io/shaanxi-capital-market-daily/observer/"
@@ -648,7 +648,8 @@ window.PROTOTYPE = {
       "production-348766fe791cecb393846f9d": "2026-11-22T10:07:28+09:00",
       "production-d89bdc504a6defe4d7492015": "2026-11-26T09:14:42+09:00",
       "production-d54944572538b8a6df986ce8": "2026-11-26T09:23:17+09:00",
-      "production-3f38cd0a855e911279f80873": "2026-11-28T09:02:39+09:00"
+      "production-3f38cd0a855e911279f80873": "2026-11-28T09:02:39+09:00",
+      "production-332b2d5981a49dfbaa98d4d5": "2026-11-30T09:33:47+09:00"
     },
     "readingPolicy": {
       "version": "listed-scope-20261019",
@@ -4877,19 +4878,19 @@ window.PROTOTYPE = {
     },
     "shareStatus": {
       "status": "no_eligible_highlights",
-      "sourceEditionId": "2026-11-28-ca61dd46fd2e",
+      "sourceEditionId": "2026-11-30-9dc7354c607e",
       "selectionMode": "current"
     },
     "discoveryCoverage": {
-      "windowStart": "2026-11-25",
-      "windowEnd": "2026-11-27",
-      "cutoff": "2026-11-27T08:02:53+08:00",
+      "windowStart": "2026-11-26",
+      "windowEnd": "2026-11-30",
+      "cutoff": "2026-11-30T08:20:35+08:00",
       "partial": true
     },
     "privateFilingHistory": {
       "start": "2026-01-01",
-      "end": "2026-11-27",
-      "checkedAt": "2026-11-27T08:06:00+08:00",
+      "end": "2026-11-30",
+      "checkedAt": "2026-11-30T08:22:45+08:00",
       "scopeCount": 92,
       "completeManagers": 92,
       "partialManagers": 0,
@@ -5125,7 +5126,7 @@ window.PROTOTYPE = {
           "name": "西安博成基金管理有限公司",
           "registrationNo": "P1067542",
           "status": "complete",
-          "visibleProducts": 3
+          "visibleProducts": 4
         },
         {
           "objectId": "private-1903221844101307",
@@ -5542,6 +5543,19 @@ window.PROTOTYPE = {
         }
       ],
       "products": [
+        {
+          "objectId": "private-1709111805102816",
+          "id": "2611271350107276",
+          "managerName": "西安博成基金管理有限公司",
+          "name": "博成高新永阳私募证券投资基金",
+          "filingNo": "SATA11",
+          "filedAt": "2026-11-27",
+          "establishedAt": "2026-11-24",
+          "custodian": "招商证券股份有限公司",
+          "state": "正在运作",
+          "url": "https://gs.amac.org.cn/amac-infodisc/res/pof/fund/2611271350107276.html",
+          "retrievedAt": "2026-11-30T08:21:16+08:00"
+        },
         {
           "objectId": "private-2107141320103302",
           "id": "2611251442103712",
@@ -6763,7 +6777,7 @@ window.PROTOTYPE = {
           "coverageComplete": true,
           "coveredManagers": 92,
           "scopeCount": 92,
-          "count": 7
+          "count": 8
         }
       ]
     }
@@ -8154,6 +8168,17 @@ window.PROTOTYPE = {
       "publicRelation": "陕西关联原因尚未完成公开资料核实。"
     },
     {
+      "id": "private-1709111805102816",
+      "type": "private",
+      "name": "西安博成基金管理有限公司",
+      "code": "P1067542",
+      "asOf": "2026-08-13",
+      "rosterTier": "PF1",
+      "rosterCategory": "陕西注册、办公",
+      "rosterAsOf": "2026-08-13",
+      "publicRelation": "陕西关联原因尚未完成公开资料核实。"
+    },
+    {
       "id": "listed-8227-hk",
       "type": "listed",
       "name": "海天天线",
@@ -8591,19 +8616,6 @@ window.PROTOTYPE = {
       "asOf": "2026-08-13",
       "rosterTier": "PF1",
       "rosterCategory": "陕西注册",
-      "rosterAsOf": "2026-08-13",
-      "source": "公开证券或登记基础身份；保留原名单资料日期，未声称更新至今天。",
-      "publicRelation": "原观察名单内对象；陕西关联原因尚未完成本页公开资料核实。"
-    },
-    {
-      "id": "private-1709111805102816",
-      "type": "private",
-      "name": "西安博成基金管理有限公司",
-      "code": "P1067542",
-      "market": "AMAC",
-      "asOf": "2026-08-13",
-      "rosterTier": "PF1",
-      "rosterCategory": "陕西注册、办公",
       "rosterAsOf": "2026-08-13",
       "source": "公开证券或登记基础身份；保留原名单资料日期，未声称更新至今天。",
       "publicRelation": "原观察名单内对象；陕西关联原因尚未完成本页公开资料核实。"
@@ -57572,6 +57584,176 @@ window.PROTOTYPE = {
           "tables": []
         }
       ]
+    },
+    {
+      "id": "production-event-827543ef0dd8130adbbd",
+      "objectId": "private-1709111805102816",
+      "type": "产品备案",
+      "topics": [
+        "私募证券基金备案",
+        "产品托管"
+      ],
+      "updates": [
+        {
+          "id": "production-332b2d5981a49dfbaa98d4d5",
+          "date": "2026-11-27",
+          "time": "",
+          "title": "博成高新永阳完成备案，公示托管人为招商证券",
+          "summary": "中国证券投资基金业协会留存公示显示，博成高新永阳私募证券投资基金（SATA11）成立于2026年11月24日，11月27日备案，由西安博成基金管理有限公司受托管理。该公示版本列示托管人为招商证券股份有限公司、运作状态为正在运作。同管理人的博成开元昭盈于2026年9月8日备案，其留存公示也列示招商证券为托管人；上述证据不足以认定本次为首次合作或发生托管迁移。",
+          "stage": "已备案",
+          "depth": "deep",
+          "coverage": "本事项有限历史研究；不等于观察池全量已更新。未取得管理人完整产品列表及全部分页，月度统计仅报告已核最低数量；未覆盖月份不记为0，不主张完整注销、清算或发行历史。 管理人登记公示原件未留存在本轮输入中，因此不沿用上一候选的登记编号、登记日期及机构类型主张；本稿管理人名称和产品管理关系由三份产品原页直接支持。 三份公示不能证明各产品托管关系自备案以来未变，也不能证明首次合作时间或同一产品发生迁移。 当前产品原件取得时间晚于研究截止42秒，两份历史产品原件也在截止后补入；仅按原页备案日期归档，不主张截止分钟之前已公开。 本轮材料均为可读HTML及文本，无PDF、扫描件或页面图片；未进行图片查看，不存在以PDF抽取表格替代原页核读的情况。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-11-30T09:33:47+09:00",
+          "compiledAt": "2026-11-30T09:33:47+09:00",
+          "researchCutoff": "2026-11-30T08:20:35+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "西安博成基金管理有限公司",
+          "version": "332b2d5981a49dfbaa98d4d57e3cba4df1da4e032a851115d833ae56c52fb8ac",
+          "important": true,
+          "production": true,
+          "prototype": false,
+          "history": [
+            {
+              "date": "2022-11-30",
+              "text": "博成高新三毅私募证券投资基金（SXU678）备案。本轮补入的公示版本列示成立日期为2022年11月24日，管理人为西安博成基金管理有限公司，托管人为华鑫证券有限责任公司；托管信息仅按本轮留存版本表述，不据此认定自备案以来未变。"
+            },
+            {
+              "date": "2026-09-08",
+              "text": "博成开元昭盈私募证券投资基金（SCN813）备案。本轮补入的公示版本列示成立日期为2026年9月2日，由西安博成基金管理有限公司受托管理，托管人为招商证券股份有限公司。"
+            },
+            {
+              "date": "2026-11-27",
+              "text": "博成高新永阳私募证券投资基金（SATA11）备案，属于产品备案事项，不表述为管理人新登记。"
+            }
+          ],
+          "business": [
+            "本次产品公示已列示招商证券为托管人，不能将其托管业务写成尚待确定。已核历史产品中，博成开元昭盈亦列示招商证券，博成高新三毅列示华鑫证券；这仅构成不同产品的托管对照，不能证明同一产品迁移或合作关系的起始时间。",
+            "如讨论证券交易及运营支持服务，应由管理人确认现有安排和实际需求；现有公示不能证明存在未开立证券账户或待采购服务。"
+          ],
+          "details": [
+            {
+              "label": "产品身份",
+              "value": "博成高新永阳私募证券投资基金；基金编号SATA11；私募证券投资基金"
+            },
+            {
+              "label": "成立及备案",
+              "value": "2026年11月24日成立，2026年11月27日备案"
+            },
+            {
+              "label": "管理关系",
+              "value": "西安博成基金管理有限公司；受托管理"
+            },
+            {
+              "label": "公示托管人及状态",
+              "value": "招商证券股份有限公司；正在运作；仅对应已留存公示版本"
+            },
+            {
+              "label": "基金信息最后更新时间",
+              "value": "2026年11月27日，不等于已核实的首次公开日期"
+            },
+            {
+              "label": "研究时间边界",
+              "value": "研究截止为2026-11-30T08:20:35+08:00；使用本轮留存及补入原件，不将原件取得时间倒写为截止前已公开"
+            }
+          ],
+          "sources": [
+            {
+              "title": "博成高新永阳私募证券投资基金公示",
+              "publisher": "中国证券投资基金业协会",
+              "date": "2026-11-27",
+              "location": "HTML物理第1页，S1.extracted.txt，基金基本信息；日期为备案日期及基金信息最后更新时间",
+              "retrievedAt": "2026-11-30T08:21:17+08:00",
+              "url": "https://gs.amac.org.cn/amac-infodisc/res/pof/fund/2611271350107276.html"
+            },
+            {
+              "title": "博成开元昭盈私募证券投资基金公示",
+              "publisher": "中国证券投资基金业协会",
+              "date": "2026-09-08",
+              "location": "HTML物理第1页，history-aa010871af83/H2.txt，基金基本信息；日期为备案日期及基金信息最后更新时间",
+              "retrievedAt": "2026-11-30T09:29:08.276173+09:00",
+              "url": "https://gs.amac.org.cn/amac-infodisc/res/pof/fund/2609081550105542.html"
+            },
+            {
+              "title": "博成高新三毅私募证券投资基金公示",
+              "publisher": "中国证券投资基金业协会",
+              "date": "2022-11-30",
+              "location": "HTML物理第1页，history-aa010871af83/H3.txt，基金基本信息；日期为备案日期及基金信息最后更新时间",
+              "retrievedAt": "2026-11-30T09:29:09.496044+09:00",
+              "url": "https://gs.amac.org.cn/amac-infodisc/res/pof/fund/2211301755106452.html"
+            }
+          ],
+          "tables": [
+            {
+              "caption": "直接相关产品对照：托管人及状态均按本轮留存公示版本列示",
+              "columns": [
+                "基金名称",
+                "编号",
+                "成立日期",
+                "备案日期",
+                "公示托管人",
+                "公示状态"
+              ],
+              "rows": [
+                [
+                  "博成高新三毅私募证券投资基金",
+                  "SXU678",
+                  "2022-11-24",
+                  "2022-11-30",
+                  "华鑫证券有限责任公司",
+                  "正在运作"
+                ],
+                [
+                  "博成开元昭盈私募证券投资基金",
+                  "SCN813",
+                  "2026-09-02",
+                  "2026-09-08",
+                  "招商证券股份有限公司",
+                  "正在运作"
+                ],
+                [
+                  "博成高新永阳私募证券投资基金",
+                  "SATA11",
+                  "2026-11-24",
+                  "2026-11-27",
+                  "招商证券股份有限公司",
+                  "正在运作"
+                ]
+              ]
+            },
+            {
+              "caption": "西安博成2026年月度新备案产品：仅列已核最低数量，非完整产品统计",
+              "columns": [
+                "月份或区间",
+                "已核数量",
+                "已核产品或覆盖说明"
+              ],
+              "rows": [
+                [
+                  "2026年1—8月",
+                  "未完成覆盖",
+                  "不能将各月记为0"
+                ],
+                [
+                  "2026年9月",
+                  "至少1只",
+                  "博成开元昭盈私募证券投资基金（SCN813）"
+                ],
+                [
+                  "2026年10月",
+                  "未完成覆盖",
+                  "不能记为0"
+                ],
+                [
+                  "2026年11月至研究截止",
+                  "至少1只",
+                  "博成高新永阳私募证券投资基金（SATA11）；按公示备案日期归月"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "editions": [
@@ -63243,6 +63425,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "ac3f32e71d152c293817",
+      "date": "2026-11-30",
+      "compiledAt": "2026-11-28T09:02:41+09:00",
+      "cutoff": "2026-11-27T08:02:53+08:00",
+      "snapshotUrl": "publications/ac3f32e71d152c293817/index.html",
+      "publishedAt": "2026-11-30T08:15:52+08:00"
+    },
     {
       "id": "9e7bee0b165294ffff27",
       "date": "2026-11-28",
