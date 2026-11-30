@@ -2,11 +2,11 @@
 (() => {
   const fail = () => { document.querySelector('#main').textContent = '内容暂时未能加载，请稍后重试。'; };
   const data = document.createElement('script');
-  data.src = 'real-data.js?v=391711e3dd936779';
+  data.src = 'real-data.js?v=ea56a0408a2eb82e';
   data.onerror = fail;
   data.onload = () => {
     const app = document.createElement('script');
-    app.src = 'app.js?v=391711e3dd936779';
+    app.src = 'app.js?v=ea56a0408a2eb82e';
     app.onerror = fail;
     document.head.append(app);
   };

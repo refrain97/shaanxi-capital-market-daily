@@ -57546,6 +57546,7 @@ window.PROTOTYPE = {
           "depth": "brief",
           "coverage": "当次事实核查；不要求全历史研究。",
           "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-11-28T08:09:42+08:00",
           "updatedAt": "2026-11-28T09:02:39+09:00",
           "compiledAt": "2026-11-28T09:02:39+09:00",
           "researchCutoff": "2026-11-27T08:02:53+08:00",
@@ -63242,6 +63243,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "9e7bee0b165294ffff27",
+      "date": "2026-11-28",
+      "compiledAt": "2026-11-28T09:02:41+09:00",
+      "cutoff": "2026-11-27T08:02:53+08:00",
+      "snapshotUrl": "publications/9e7bee0b165294ffff27/index.html",
+      "publishedAt": "2026-11-28T08:09:42+08:00"
+    },
     {
       "id": "96ca4661b0ec12b9dd50",
       "date": "2026-11-27",
