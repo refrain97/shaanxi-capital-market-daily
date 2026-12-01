@@ -5,8 +5,8 @@ window.PROTOTYPE = {
     "prototype": false,
     "publicOutput": true,
     "production": {
-      "id": "2026-12-01-4fd826bd42ba",
-      "compiledAt": "2026-12-01T11:08:46+09:00",
+      "id": "2026-12-01-51129677643b",
+      "compiledAt": "2026-12-01T11:32:01+09:00",
       "cutoff": "2026-12-01T08:08:11+08:00",
       "windowStart": "2026-11-29",
       "windowEnd": "2026-12-01",
@@ -14,9 +14,11 @@ window.PROTOTYPE = {
       "sourceDiscoveryCutoff": "2026-12-01T08:08:11+08:00",
       "coverageNote": "本轮仍有事项未完成研究或核查；来源覆盖存在缺口，不代表全量更新。区域来源有限；私募主体变化前后证据仍待核实。",
       "updateIds": [
+        "production-af993a93b3ca19b5b4fdcd97",
         "production-73bb9b9f8c17c587a9716a4e",
         "production-63133be6bbf5be68b60dcc74",
-        "production-5d14a16bb8d987a1bdd970c3"
+        "production-5d14a16bb8d987a1bdd970c3",
+        "production-1376e1dfa90aab2616a360d4"
       ],
       "status": "public",
       "publicUrl": "https://refrain97.github.io/shaanxi-capital-market-daily/observer/"
@@ -652,7 +654,9 @@ window.PROTOTYPE = {
       "production-332b2d5981a49dfbaa98d4d5": "2026-11-30T09:33:47+09:00",
       "production-5d14a16bb8d987a1bdd970c3": "2026-12-01T10:32:38+09:00",
       "production-73bb9b9f8c17c587a9716a4e": "2026-12-01T10:32:38+09:00",
-      "production-63133be6bbf5be68b60dcc74": "2026-12-01T11:08:45+09:00"
+      "production-63133be6bbf5be68b60dcc74": "2026-12-01T11:08:45+09:00",
+      "production-1376e1dfa90aab2616a360d4": "2026-12-01T11:31:58+09:00",
+      "production-af993a93b3ca19b5b4fdcd97": "2026-12-01T11:31:58+09:00"
     },
     "readingPolicy": {
       "version": "listed-scope-20261019",
@@ -2866,6 +2870,13 @@ window.PROTOTYPE = {
           "level": "brief",
           "summary": "西部材料2026年10月30日披露，董事会于10月28日审议通过提名李建峰、郑树军、康彦、黄张洪、乔丰为第九届董事会非独立董事候选人的议案。该议案拟提交11月20日召开的2026年第三次临时股东会，以累积投票制、等额选举方式表决，尚待股东会选举。"
         },
+        "production-1376e1dfa90aab2616a360d4": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "西部材料2026年12月1日公告，包括第九届董事会非独立董事换届在内的相关事项已于近日完成工商变更登记及备案手续，并取得西安市市场监督管理局换发的营业执照。公告未披露手续完成的具体日期。"
+        },
         "production-6f586b29192198cbc6a09340": {
           "version": "listed-scope-20261019",
           "action": "其他",
@@ -3200,6 +3211,13 @@ window.PROTOTYPE = {
           "group": "其他动态",
           "level": "brief",
           "summary": "西部金属材料股份有限公司2026年10月30日公告，董事会于10月28日审议通过提名董南雁、杨冠军、李永宁为第九届董事会独立董事候选人的议案。相关选举拟提交11月20日召开的2026年第三次临时股东会，候选人的任职资格和独立性尚需经深交所备案审核无异议后方可表决。"
+        },
+        "production-af993a93b3ca19b5b4fdcd97": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "西部材料2026年12月1日公告，包括第九届董事会独立董事换届在内的相关事项已于近日完成工商变更登记及备案手续。公告统一披露了上述办理结果，未单独列示独立董事换届事项的备案完成日期。"
         },
         "production-de89d2fc8abdc65b3fda967f": {
           "version": "listed-scope-20261019",
@@ -4888,7 +4906,7 @@ window.PROTOTYPE = {
     },
     "shareStatus": {
       "status": "no_eligible_highlights",
-      "sourceEditionId": "2026-12-01-4fd826bd42ba",
+      "sourceEditionId": "2026-12-01-51129677643b",
       "selectionMode": "current"
     },
     "discoveryCoverage": {
@@ -37178,6 +37196,40 @@ window.PROTOTYPE = {
             }
           ],
           "tables": []
+        },
+        {
+          "id": "production-1376e1dfa90aab2616a360d4",
+          "date": "2026-12-01",
+          "time": "",
+          "title": "披露非独立董事换届相关登记备案完成",
+          "summary": "西部材料2026年12月1日公告，包括第九届董事会非独立董事换届在内的相关事项已于近日完成工商变更登记及备案手续，并取得西安市市场监督管理局换发的营业执照。公告未披露手续完成的具体日期。",
+          "stage": "公司披露换届相关工商变更登记及备案手续近日已完成，并取得换发的营业执照；未披露手续完成的具体日期",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-12-01T11:31:58+09:00",
+          "compiledAt": "2026-12-01T11:31:58+09:00",
+          "researchCutoff": "2026-12-01T08:08:11+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "西部材料",
+          "version": "1376e1dfa90aab2616a360d4ce3086e91f4c4f706be121e7d4bb79f666d2d13c",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "西部金属材料股份有限公司关于完成工商变更登记并换发营业执照的公告",
+              "publisher": "西部金属材料股份有限公司",
+              "date": "2026-12-01",
+              "location": "物理第1页基本情况及工商变更登记情况、第2页落款",
+              "retrievedAt": "2026-12-01T08:08:44+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697056.PDF"
+            }
+          ],
+          "tables": []
         }
       ]
     },
@@ -40448,6 +40500,40 @@ window.PROTOTYPE = {
               "location": "物理第1—2页，会议时间、提案编码表及表决前提",
               "retrievedAt": "2026-11-05T08:04:51+08:00",
               "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225644071.PDF"
+            }
+          ],
+          "tables": []
+        },
+        {
+          "id": "production-af993a93b3ca19b5b4fdcd97",
+          "date": "2026-12-01",
+          "time": "",
+          "title": "披露独立董事换届相关备案完成",
+          "summary": "西部材料2026年12月1日公告，包括第九届董事会独立董事换届在内的相关事项已于近日完成工商变更登记及备案手续。公告统一披露了上述办理结果，未单独列示独立董事换届事项的备案完成日期。",
+          "stage": "公司披露包括独立董事换届在内的上述事项相关工商变更登记及备案手续已完成；未逐项披露办理日期",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-12-01T11:31:59+09:00",
+          "compiledAt": "2026-12-01T11:31:59+09:00",
+          "researchCutoff": "2026-12-01T08:08:11+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "西部材料",
+          "version": "af993a93b3ca19b5b4fdcd9700860aab3ce5c9121254274742421d4ab78d2523",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "西部金属材料股份有限公司关于完成工商变更登记并换发营业执照的公告",
+              "publisher": "西部金属材料股份有限公司",
+              "date": "2026-12-01",
+              "location": "物理第1页基本情况及工商变更登记情况、第2页落款",
+              "retrievedAt": "2026-12-01T08:08:44+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225697056.PDF"
             }
           ],
           "tables": []
@@ -48918,6 +49004,7 @@ window.PROTOTYPE = {
           "depth": "brief",
           "coverage": "当次事实核查；不要求全历史研究。",
           "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-12-01T10:13:34+08:00",
           "updatedAt": "2026-12-01T11:08:45+09:00",
           "compiledAt": "2026-12-01T11:08:45+09:00",
           "researchCutoff": "2026-12-01T08:08:11+08:00",
@@ -63471,6 +63558,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "e03860f310bcfaa4e0ec",
+      "date": "2026-12-01",
+      "compiledAt": "2026-12-01T11:08:46+09:00",
+      "cutoff": "2026-12-01T08:08:11+08:00",
+      "snapshotUrl": "publications/e03860f310bcfaa4e0ec/index.html",
+      "publishedAt": "2026-12-01T10:13:34+08:00"
+    },
     {
       "id": "5326bbe654b562f818c8",
       "date": "2026-12-01",
