@@ -4889,8 +4889,8 @@ window.PROTOTYPE = {
     },
     "privateFilingHistory": {
       "start": "2026-01-01",
-      "end": "2026-11-30",
-      "checkedAt": "2026-11-30T08:22:45+08:00",
+      "end": "2026-12-01",
+      "checkedAt": "2026-12-01T08:15:48+08:00",
       "scopeCount": 92,
       "completeManagers": 92,
       "partialManagers": 0,
@@ -5091,7 +5091,7 @@ window.PROTOTYPE = {
           "name": "西咸新区旷特投资管理有限公司",
           "registrationNo": "P1069468",
           "status": "complete",
-          "visibleProducts": 2
+          "visibleProducts": 3
         },
         {
           "objectId": "private-1701061825108832",
@@ -5543,6 +5543,19 @@ window.PROTOTYPE = {
         }
       ],
       "products": [
+        {
+          "objectId": "private-1809181551101419",
+          "id": "2611301644100867",
+          "managerName": "西咸新区旷特投资管理有限公司",
+          "name": "旷特飞雪3号私募证券投资基金",
+          "filingNo": "SJP135",
+          "filedAt": "2026-11-30",
+          "establishedAt": "2026-11-20",
+          "custodian": "国投证券股份有限公司",
+          "state": "正在运作",
+          "url": "https://gs.amac.org.cn/amac-infodisc/res/pof/fund/2611301644100867.html",
+          "retrievedAt": "2026-12-01T08:11:50+08:00"
+        },
         {
           "objectId": "private-1709111805102816",
           "id": "2611271350107276",
@@ -6777,7 +6790,14 @@ window.PROTOTYPE = {
           "coverageComplete": true,
           "coveredManagers": 92,
           "scopeCount": 92,
-          "count": 8
+          "count": 9
+        },
+        {
+          "month": "2026-12",
+          "coverageComplete": true,
+          "coveredManagers": 92,
+          "scopeCount": 92,
+          "count": 0
         }
       ]
     }
@@ -57604,6 +57624,7 @@ window.PROTOTYPE = {
           "depth": "deep",
           "coverage": "本事项有限历史研究；不等于观察池全量已更新。未取得管理人完整产品列表及全部分页，月度统计仅报告已核最低数量；未覆盖月份不记为0，不主张完整注销、清算或发行历史。 管理人登记公示原件未留存在本轮输入中，因此不沿用上一候选的登记编号、登记日期及机构类型主张；本稿管理人名称和产品管理关系由三份产品原页直接支持。 三份公示不能证明各产品托管关系自备案以来未变，也不能证明首次合作时间或同一产品发生迁移。 当前产品原件取得时间晚于研究截止42秒，两份历史产品原件也在截止后补入；仅按原页备案日期归档，不主张截止分钟之前已公开。 本轮材料均为可读HTML及文本，无PDF、扫描件或页面图片；未进行图片查看，不存在以PDF抽取表格替代原页核读的情况。",
           "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-11-30T08:37:55+08:00",
           "updatedAt": "2026-11-30T09:33:47+09:00",
           "compiledAt": "2026-11-30T09:33:47+09:00",
           "researchCutoff": "2026-11-30T08:20:35+08:00",
@@ -63425,6 +63446,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "99c167583a7941b4c4e5",
+      "date": "2026-11-30",
+      "compiledAt": "2026-11-30T09:33:48+09:00",
+      "cutoff": "2026-11-30T08:20:35+08:00",
+      "snapshotUrl": "publications/99c167583a7941b4c4e5/index.html",
+      "publishedAt": "2026-11-30T08:37:55+08:00"
+    },
     {
       "id": "ac3f32e71d152c293817",
       "date": "2026-11-30",
