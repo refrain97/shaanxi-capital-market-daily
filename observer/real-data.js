@@ -5,16 +5,17 @@ window.PROTOTYPE = {
     "prototype": false,
     "publicOutput": true,
     "production": {
-      "id": "2026-11-30-9dc7354c607e",
-      "compiledAt": "2026-11-30T09:33:48+09:00",
-      "cutoff": "2026-11-30T08:20:35+08:00",
-      "windowStart": "2026-11-26",
-      "windowEnd": "2026-11-30",
-      "researchCutoff": "2026-11-30T08:20:35+08:00",
-      "sourceDiscoveryCutoff": "2026-11-30T08:20:35+08:00",
+      "id": "2026-12-01-5586f251b98c",
+      "compiledAt": "2026-12-01T10:32:41+09:00",
+      "cutoff": "2026-12-01T08:08:11+08:00",
+      "windowStart": "2026-11-29",
+      "windowEnd": "2026-12-01",
+      "researchCutoff": "2026-12-01T08:08:11+08:00",
+      "sourceDiscoveryCutoff": "2026-12-01T08:08:11+08:00",
       "coverageNote": "本轮仍有事项未完成研究或核查；来源覆盖存在缺口，不代表全量更新。区域来源有限；私募主体变化前后证据仍待核实。",
       "updateIds": [
-        "production-332b2d5981a49dfbaa98d4d5"
+        "production-73bb9b9f8c17c587a9716a4e",
+        "production-5d14a16bb8d987a1bdd970c3"
       ],
       "status": "public",
       "publicUrl": "https://refrain97.github.io/shaanxi-capital-market-daily/observer/"
@@ -365,7 +366,6 @@ window.PROTOTYPE = {
       "production-080ea63f0a7e53730546fc04": "2026-11-06T01:14:01-08:00",
       "production-da8bb3b65369f55f957229d2": "2026-11-06T01:27:32-08:00",
       "production-08125acff1f10666e8327f72": "2026-11-06T01:27:32-08:00",
-      "production-3ebb6e8f8d3d60466551f370": "2026-11-06T01:27:32-08:00",
       "production-cbc10ccfee8a1e710503023a": "2026-11-06T01:27:32-08:00",
       "production-9041551624dc78082a4d96bd": "2026-11-10T16:22:44-08:00",
       "production-1b45b982a4b1d616a99c6c42": "2026-11-10T16:31:14-08:00",
@@ -515,9 +515,7 @@ window.PROTOTYPE = {
       "production-6a1918a5f8934c67b12bf93e": "2026-11-11T08:44:59-08:00",
       "production-14c29cba564a73acf2a38207": "2026-11-11T08:44:59-08:00",
       "production-c15d2c0723270834d8aac9bc": "2026-11-11T08:51:23-08:00",
-      "production-11c655386b908de984238ce6": "2026-11-11T08:51:23-08:00",
       "production-2b899e0aa09b479a0ad0565e": "2026-11-11T08:53:00-08:00",
-      "production-59e7ea7accc1994f61d6da34": "2026-11-11T09:02:52-08:00",
       "production-2cf4c7721fa72be2a52cc59e": "2026-11-11T09:02:52-08:00",
       "production-05dad07686c56e48d95b411b": "2026-11-11T09:02:52-08:00",
       "production-92706b2e693459a8bbdc2cb1": "2026-11-11T09:06:50-08:00",
@@ -556,7 +554,6 @@ window.PROTOTYPE = {
       "production-5f9f3c53f501face2a59dbec": "2026-11-11T11:12:51-08:00",
       "production-ada99e9697f7e048606d7298": "2026-11-11T11:24:18-08:00",
       "production-25ed2fac43c141594be1218c": "2026-11-11T11:27:44-08:00",
-      "production-f1fe5610650489487921d896": "2026-11-11T11:27:44-08:00",
       "production-330431469b053ec77411b0d1": "2026-11-13T16:02:24-08:00",
       "production-6fb89323141d9376817560e5": "2026-11-13T16:05:48-08:00",
       "production-9dc99ef44bec5d9af8bf0fd7": "2026-11-13T16:16:49-08:00",
@@ -649,7 +646,9 @@ window.PROTOTYPE = {
       "production-d89bdc504a6defe4d7492015": "2026-11-26T09:14:42+09:00",
       "production-d54944572538b8a6df986ce8": "2026-11-26T09:23:17+09:00",
       "production-3f38cd0a855e911279f80873": "2026-11-28T09:02:39+09:00",
-      "production-332b2d5981a49dfbaa98d4d5": "2026-11-30T09:33:47+09:00"
+      "production-332b2d5981a49dfbaa98d4d5": "2026-11-30T09:33:47+09:00",
+      "production-5d14a16bb8d987a1bdd970c3": "2026-12-01T10:32:38+09:00",
+      "production-73bb9b9f8c17c587a9716a4e": "2026-12-01T10:32:38+09:00"
     },
     "readingPolicy": {
       "version": "listed-scope-20261019",
@@ -1738,6 +1737,13 @@ window.PROTOTYPE = {
           "group": "其他动态",
           "level": "brief",
           "summary": "陕西广电网络传媒（集团）股份有限公司2026年10月20日披露公告（落款10月19日）：截至9月30日已偿还前期逾期金融债务2,616.12万元；截至本次公告披露日，新增逾期金融债务16,295.53万元，累计逾期36,344.87万元，占最近一期经审计净资产的67.02%。公司表示目前处于预重整阶段，除维系生产经营的必要开支外，不得对外清偿债务，有关债务清偿将依法合规进行。"
+        },
+        "production-73bb9b9f8c17c587a9716a4e": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "陕西广电网络传媒（集团）股份有限公司2026年12月1日披露，自10月19日前次公告至本次公告披露日，新增逾期金融债务8,807.19万元，累计逾期44,042.55万元，占最近一期经审计净资产的81.22%。公司称目前处于预重整阶段，除维系生产经营的必要开支外不得对外清偿债务，正持续与债权人协商处理逾期事项。"
         },
         "production-e23c757849867445ff34faa7": {
           "version": "listed-scope-20261019",
@@ -3068,13 +3074,6 @@ window.PROTOTYPE = {
           "level": "brief",
           "summary": "航发动力2026年10月30日公告，10月28日召开的第十一届董事会第十八次会议审议通过聘任刘晓飞为公司副总经理，聘期自本次董事会审议通过之日起至第十一届董事会届满之日止。"
         },
-        "production-3ebb6e8f8d3d60466551f370": {
-          "version": "listed-scope-20261019",
-          "action": "其他",
-          "group": "其他动态",
-          "level": "brief",
-          "summary": "三达膜2026年10月30日公告，董事会于10月29日审议通过续聘容诚会计师事务所（特殊普通合伙）为公司2026年度财务报告及内部控制审计机构，聘期一年。该事项尚需提交2026年第三次临时股东会审议，通过后生效；审计费用拟由双方协商确定，公告未披露确定金额。"
-        },
         "production-cbc10ccfee8a1e710503023a": {
           "version": "listed-scope-20261019",
           "action": "其他",
@@ -4092,26 +4091,12 @@ window.PROTOTYPE = {
           "level": "brief",
           "summary": "陕鼓动力2026年10月28日披露，公司第九届董事会第三十一次会议于10月26日审议通过2026年第三季度报告议案，表决结果为同意9票、反对0票、弃权0票。"
         },
-        "production-11c655386b908de984238ce6": {
-          "version": "listed-scope-20261019",
-          "action": "其他",
-          "group": "其他动态",
-          "level": "brief",
-          "summary": "陕西煤业2026年10月28日披露，公司第四届董事会第十次会议于10月27日以7票赞成、0票反对、0票弃权通过修订《关联交易管理制度》的议案。该议案尚需提交股东会审议。"
-        },
         "production-2b899e0aa09b479a0ad0565e": {
           "version": "listed-scope-20261019",
           "action": "其他",
           "group": "其他动态",
           "level": "brief",
           "summary": "东华工程科技股份有限公司于2026年10月28日披露2026年第三季度报告，该报告已于10月26日获第八届董事会第十九次会议审议通过，同意9票、反对0票、弃权0票。公司第三季度财务会计报告未经审计。"
-        },
-        "production-59e7ea7accc1994f61d6da34": {
-          "version": "listed-scope-20261019",
-          "action": "其他",
-          "group": "其他动态",
-          "level": "brief",
-          "summary": "陕西煤业2026年10月28日披露，10月27日董事会同意提名李冬为第四届董事会独立董事候选人，拟任提名委员会主任委员及战略（ESG管理）、安全健康与环保委员会委员。其任职资格和独立性尚需上海证券交易所审核无异议，议案尚需股东会审议，任期自股东会审议通过之日起至第四届董事会届满时止。"
         },
         "production-2cf4c7721fa72be2a52cc59e": {
           "version": "listed-scope-20261019",
@@ -4367,13 +4352,6 @@ window.PROTOTYPE = {
           "group": "其他动态",
           "level": "brief",
           "summary": "中航富士达科技股份有限公司2026年10月28日公告，董事会审议通过聘任常国亮为董事会秘书，自2026年10月27日起生效，任期至第八届董事会任期届满之日止。朱克元自同日起不再担任董事会秘书，继续担任公司副总经理、财务负责人。"
-        },
-        "production-f1fe5610650489487921d896": {
-          "version": "listed-scope-20261019",
-          "action": "其他",
-          "group": "其他动态",
-          "level": "brief",
-          "summary": "陕西煤业2026年10月28日披露，董事会于10月27日审议通过日常关联交易议案，拟将2026年度向陕煤集团或其下属相关关联企业采购原料、材料和设备、接受工程劳务和综合服务的预计金额由4,555,290万元调至4,800,000万元。2027年度上述类别预计金额为5,170,000万元，均属预计发生金额，相关议案尚需提交股东会审议。"
         },
         "production-330431469b053ec77411b0d1": {
           "version": "listed-scope-20261019",
@@ -4869,6 +4847,13 @@ window.PROTOTYPE = {
           "group": "其他动态",
           "level": "brief",
           "summary": "彩虹集团新能源股份有限公司2026年11月26日公告，拟委任立信会计师事务所（特殊普通合伙）为2026年度核数师，尚待2026年12月16日临时股东会批准。现任核数师大信已提呈辞任，自股东批准委任新核数师之日起生效；本集团2026年度估计审计费用为人民币180万至210万元，并拟提请股东授权董事会厘定薪酬。"
+        },
+        "production-5d14a16bb8d987a1bdd970c3": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "三达膜环境技术股份有限公司2026年12月1日披露的股东会会议资料显示，2027年度日常关联交易预计合计人民币4,597.35万元，主要涉及向关联人租赁厂房以及销售膜设备、净水设备、备品备件和相关运维服务。该议案已于11月23日获董事会审议通过，现提请2026年第三次临时股东会审议，具体交易合同或协议将在股东会审议通过后根据业务开展情况签署。"
         }
       }
     },
@@ -4878,13 +4863,13 @@ window.PROTOTYPE = {
     },
     "shareStatus": {
       "status": "no_eligible_highlights",
-      "sourceEditionId": "2026-11-30-9dc7354c607e",
+      "sourceEditionId": "2026-12-01-5586f251b98c",
       "selectionMode": "current"
     },
     "discoveryCoverage": {
-      "windowStart": "2026-11-26",
-      "windowEnd": "2026-11-30",
-      "cutoff": "2026-11-30T08:20:35+08:00",
+      "windowStart": "2026-11-29",
+      "windowEnd": "2026-12-01",
+      "cutoff": "2026-12-01T08:08:11+08:00",
       "partial": true
     },
     "privateFilingHistory": {
@@ -7950,11 +7935,11 @@ window.PROTOTYPE = {
       "publicRelation": "陕西关联原因尚未完成公开资料核实。"
     },
     {
-      "id": "listed-688101-sh",
+      "id": "listed-001299-sz",
       "type": "listed",
-      "name": "三达膜",
-      "code": "688101.SH",
-      "market": "SH",
+      "name": "美能能源",
+      "code": "001299.SZ",
+      "market": "SZ",
       "asOf": "2026-03-31",
       "rosterTier": "L1",
       "rosterCategory": "陕西辖区A股",
@@ -7962,11 +7947,11 @@ window.PROTOTYPE = {
       "publicRelation": "陕西关联原因尚未完成公开资料核实。"
     },
     {
-      "id": "listed-001299-sz",
+      "id": "listed-688101-sh",
       "type": "listed",
-      "name": "美能能源",
-      "code": "001299.SZ",
-      "market": "SZ",
+      "name": "三达膜",
+      "code": "688101.SH",
+      "market": "SH",
       "asOf": "2026-03-31",
       "rosterTier": "L1",
       "rosterCategory": "陕西辖区A股",
@@ -27094,6 +27079,40 @@ window.PROTOTYPE = {
             }
           ],
           "tables": []
+        },
+        {
+          "id": "production-73bb9b9f8c17c587a9716a4e",
+          "date": "2026-12-01",
+          "time": "",
+          "title": "新增逾期金融债务8,807.19万元，累计逾期44,042.55万元",
+          "summary": "陕西广电网络传媒（集团）股份有限公司2026年12月1日披露，自10月19日前次公告至本次公告披露日，新增逾期金融债务8,807.19万元，累计逾期44,042.55万元，占最近一期经审计净资产的81.22%。公司称目前处于预重整阶段，除维系生产经营的必要开支外不得对外清偿债务，正持续与债权人协商处理逾期事项。",
+          "stage": "披露前次公告以来新增逾期及截至本公告披露日累计逾期，债务协商仍在推进",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-12-01T10:32:39+09:00",
+          "compiledAt": "2026-12-01T10:32:39+09:00",
+          "researchCutoff": "2026-12-01T08:08:11+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "广电网络",
+          "version": "73bb9b9f8c17c587a9716a4e806a80e5a2034fd66edba1d04db2fde2f4b20b91",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "关于部分金融债务逾期进展的公告",
+              "publisher": "陕西广电网络传媒（集团）股份有限公司",
+              "date": "2026-12-01",
+              "location": "物理第1—2页；公告落款日期为2026年11月30日",
+              "retrievedAt": "2026-12-01T08:09:18+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696435.PDF"
+            }
+          ],
+          "tables": []
         }
       ]
     },
@@ -39034,53 +39053,6 @@ window.PROTOTYPE = {
       ]
     },
     {
-      "id": "production-event-4734dc1b26508b7f877a",
-      "objectId": "listed-688101-sh",
-      "type": "续聘会计师事务所",
-      "topics": [
-        "2026年度财务报告审计",
-        "内部控制审计",
-        "待股东会审议"
-      ],
-      "updates": [
-        {
-          "id": "production-3ebb6e8f8d3d60466551f370",
-          "date": "2026-10-30",
-          "time": "",
-          "title": "拟续聘容诚，尚待股东会审议",
-          "summary": "三达膜2026年10月30日公告，董事会于10月29日审议通过续聘容诚会计师事务所（特殊普通合伙）为公司2026年度财务报告及内部控制审计机构，聘期一年。该事项尚需提交2026年第三次临时股东会审议，通过后生效；审计费用拟由双方协商确定，公告未披露确定金额。",
-          "stage": "2026年10月29日董事会审议通过，尚需2026年第三次临时股东会审议通过后生效",
-          "depth": "brief",
-          "coverage": "当次事实核查；不要求全历史研究。",
-          "occurredAt": "详见本次动态与历史节点",
-          "publishedAt": "2026-11-06T17:35:23+08:00",
-          "updatedAt": "2026-11-06T01:27:33-08:00",
-          "compiledAt": "2026-11-06T01:27:33-08:00",
-          "researchCutoff": "2026-11-01T23:59:59+08:00",
-          "disclosureLabel": "资料披露",
-          "objectNameAtDisclosure": "三达膜",
-          "version": "3ebb6e8f8d3d60466551f370a47699037abaeb77e7ffc48e817ab15ce0ff5fb0",
-          "important": false,
-          "production": true,
-          "prototype": false,
-          "history": [],
-          "business": [],
-          "details": [],
-          "sources": [
-            {
-              "title": "三达膜环境技术股份有限公司关于续聘会计师事务所的公告",
-              "publisher": "三达膜环境技术股份有限公司",
-              "date": "2026-10-30",
-              "location": "物理第3页审计收费、第4页董事会审议情况及生效日期",
-              "retrievedAt": "2026-11-05T08:06:47+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643361.PDF"
-            }
-          ],
-          "tables": []
-        }
-      ]
-    },
-    {
       "id": "production-event-1ba3abfe4c55f9f05b76",
       "objectId": "listed-000564-sz",
       "type": "高级管理人员聘任",
@@ -48760,52 +48732,6 @@ window.PROTOTYPE = {
       ]
     },
     {
-      "id": "production-event-6743701c9e99d4fdd3b9",
-      "objectId": "listed-601225-sh",
-      "type": "关联交易管理制度修订",
-      "topics": [
-        "公司治理",
-        "关联交易管理制度"
-      ],
-      "updates": [
-        {
-          "id": "production-11c655386b908de984238ce6",
-          "date": "2026-10-28",
-          "time": "",
-          "title": "董事会同意修订关联交易管理制度，尚需股东会审议",
-          "summary": "陕西煤业2026年10月28日披露，公司第四届董事会第十次会议于10月27日以7票赞成、0票反对、0票弃权通过修订《关联交易管理制度》的议案。该议案尚需提交股东会审议。",
-          "stage": "董事会审议通过，尚需提交股东会审议",
-          "depth": "brief",
-          "coverage": "当次事实核查；不要求全历史研究。",
-          "occurredAt": "详见本次动态与历史节点",
-          "publishedAt": "2026-11-12T01:01:34+08:00",
-          "updatedAt": "2026-11-11T08:51:23-08:00",
-          "compiledAt": "2026-11-11T08:51:23-08:00",
-          "researchCutoff": "2026-11-01T23:59:59+08:00",
-          "disclosureLabel": "资料披露",
-          "objectNameAtDisclosure": "陕西煤业",
-          "version": "11c655386b908de984238ce67715f3b6596cef576ad60fe8bdaeb8a9718026ba",
-          "important": false,
-          "production": true,
-          "prototype": false,
-          "history": [],
-          "business": [],
-          "details": [],
-          "sources": [
-            {
-              "title": "陕西煤业股份有限公司第四届董事会第十次会议决议公告",
-              "publisher": "陕西煤业股份有限公司",
-              "date": "2026-10-28",
-              "location": "物理第1页会议召开情况、第2页第5项议案；第3页落款日期为2026年10月27日",
-              "retrievedAt": "2026-11-05T08:06:33+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628005.PDF"
-            }
-          ],
-          "tables": []
-        }
-      ]
-    },
-    {
       "id": "production-event-f91861d5860aac86d6c4",
       "objectId": "listed-002140-sz",
       "type": "定期报告审议与披露",
@@ -48852,60 +48778,6 @@ window.PROTOTYPE = {
               "location": "物理第1页：报告名称；物理第11页：审计报告",
               "retrievedAt": "2026-11-05T08:08:08+08:00",
               "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628647.PDF"
-            }
-          ],
-          "tables": []
-        }
-      ]
-    },
-    {
-      "id": "production-event-a10ffa83fd14d1203c41",
-      "objectId": "listed-601225-sh",
-      "type": "独立董事更换",
-      "topics": [
-        "独立董事候选人提名",
-        "专门委员会任职安排"
-      ],
-      "updates": [
-        {
-          "id": "production-59e7ea7accc1994f61d6da34",
-          "date": "2026-10-28",
-          "time": "",
-          "title": "提名李冬为独立董事候选人",
-          "summary": "陕西煤业2026年10月28日披露，10月27日董事会同意提名李冬为第四届董事会独立董事候选人，拟任提名委员会主任委员及战略（ESG管理）、安全健康与环保委员会委员。其任职资格和独立性尚需上海证券交易所审核无异议，议案尚需股东会审议，任期自股东会审议通过之日起至第四届董事会届满时止。",
-          "stage": "董事会通过提名，尚需交易所审核无异议及股东会审议",
-          "depth": "brief",
-          "coverage": "当次事实核查；不要求全历史研究。",
-          "occurredAt": "详见本次动态与历史节点",
-          "publishedAt": "2026-11-12T01:16:24+08:00",
-          "updatedAt": "2026-11-11T09:02:52-08:00",
-          "compiledAt": "2026-11-11T09:02:52-08:00",
-          "researchCutoff": "2026-11-01T23:59:59+08:00",
-          "disclosureLabel": "资料披露",
-          "objectNameAtDisclosure": "陕西煤业",
-          "version": "59e7ea7accc1994f61d6da347431ab34bd5aa13c258863f2015c6ebb8f7d0e00",
-          "important": false,
-          "production": true,
-          "prototype": false,
-          "history": [],
-          "business": [],
-          "details": [],
-          "sources": [
-            {
-              "title": "陕西煤业股份有限公司关于更换独立董事及相关专门委员会委员的公告",
-              "publisher": "陕西煤业股份有限公司",
-              "date": "2026-10-28",
-              "location": "物理第1页提名及任职条件；第2页落款",
-              "retrievedAt": "2026-11-05T08:06:33+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628006.PDF"
-            },
-            {
-              "title": "陕西煤业股份有限公司第四届董事会第十次会议决议公告",
-              "publisher": "陕西煤业股份有限公司",
-              "date": "2026-10-28",
-              "location": "物理第1页会议召开情况及第1项议案",
-              "retrievedAt": "2026-11-05T08:06:33+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628005.PDF"
             }
           ],
           "tables": []
@@ -51407,61 +51279,6 @@ window.PROTOTYPE = {
               "location": "物理第6—7页：第七项议案",
               "retrievedAt": "2026-11-05T08:07:16+08:00",
               "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225638613.PDF"
-            }
-          ],
-          "tables": []
-        }
-      ]
-    },
-    {
-      "id": "production-event-e4d682c90790e874d22e",
-      "objectId": "listed-601225-sh",
-      "type": "日常关联交易额度调整及年度预计",
-      "topics": [
-        "2026年度采购额度调整",
-        "2027年度日常关联交易预计",
-        "财务公司存贷款及票据服务"
-      ],
-      "updates": [
-        {
-          "id": "production-f1fe5610650489487921d896",
-          "date": "2026-10-28",
-          "time": "",
-          "title": "拟上调2026年度关联采购及服务预计金额，并披露2027年度预计",
-          "summary": "陕西煤业2026年10月28日披露，董事会于10月27日审议通过日常关联交易议案，拟将2026年度向陕煤集团或其下属相关关联企业采购原料、材料和设备、接受工程劳务和综合服务的预计金额由4,555,290万元调至4,800,000万元。2027年度上述类别预计金额为5,170,000万元，均属预计发生金额，相关议案尚需提交股东会审议。",
-          "stage": "董事会审议通过，尚需提交股东会审议",
-          "depth": "brief",
-          "coverage": "当次事实核查；不要求全历史研究。",
-          "occurredAt": "详见本次动态与历史节点",
-          "publishedAt": "2026-11-12T03:32:22+08:00",
-          "updatedAt": "2026-11-11T11:27:45-08:00",
-          "compiledAt": "2026-11-11T11:27:45-08:00",
-          "researchCutoff": "2026-11-01T23:59:59+08:00",
-          "disclosureLabel": "资料披露",
-          "objectNameAtDisclosure": "陕西煤业",
-          "version": "f1fe5610650489487921d89620574cee22132fe8e5fce00b9951f760898690dc",
-          "important": false,
-          "production": true,
-          "prototype": false,
-          "history": [],
-          "business": [],
-          "details": [],
-          "sources": [
-            {
-              "title": "陕西煤业股份有限公司日常关联交易的公告",
-              "publisher": "陕西煤业股份有限公司",
-              "date": "2026-10-28",
-              "location": "物理第1页：审议程序；第3—4页：2026年度调整及2027年度预计表；第9页落款日期为2026年10月27日",
-              "retrievedAt": "2026-11-05T08:06:34+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225627973.PDF"
-            },
-            {
-              "title": "陕西煤业股份有限公司第四届董事会第十次会议决议公告",
-              "publisher": "陕西煤业股份有限公司",
-              "date": "2026-10-28",
-              "location": "物理第2页：第四项议案；第3页落款日期为2026年10月27日",
-              "retrievedAt": "2026-11-05T08:06:33+08:00",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628005.PDF"
             }
           ],
           "tables": []
@@ -57775,6 +57592,53 @@ window.PROTOTYPE = {
           ]
         }
       ]
+    },
+    {
+      "id": "production-event-5c6f89d0e41cc55e5c53",
+      "objectId": "listed-688101-sh",
+      "type": "日常关联交易额度预计",
+      "topics": [
+        "2027年度日常关联交易",
+        "商品及服务销售",
+        "厂房租赁",
+        "股东会待审议"
+      ],
+      "updates": [
+        {
+          "id": "production-5d14a16bb8d987a1bdd970c3",
+          "date": "2026-12-01",
+          "time": "",
+          "title": "拟定2027年度日常关联交易额度4,597.35万元",
+          "summary": "三达膜环境技术股份有限公司2026年12月1日披露的股东会会议资料显示，2027年度日常关联交易预计合计人民币4,597.35万元，主要涉及向关联人租赁厂房以及销售膜设备、净水设备、备品备件和相关运维服务。该议案已于11月23日获董事会审议通过，现提请2026年第三次临时股东会审议，具体交易合同或协议将在股东会审议通过后根据业务开展情况签署。",
+          "stage": "11月23日董事会已通过年度预计议案，现提请股东会审议，具体交易合同待后续签署",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-12-01T10:32:38+09:00",
+          "compiledAt": "2026-12-01T10:32:38+09:00",
+          "researchCutoff": "2026-12-01T08:08:11+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "三达膜",
+          "version": "5d14a16bb8d987a1bdd970c352ab4cf8f6f0911e7fdecdfa46ab847a983146d0",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "2026年第三次临时股东会会议资料",
+              "publisher": "三达膜环境技术股份有限公司",
+              "date": "2026-12-01",
+              "location": "物理第15—16页、19页，议案三",
+              "retrievedAt": "2026-12-01T08:09:36+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696421.PDF"
+            }
+          ],
+          "tables": []
+        }
+      ]
     }
   ],
   "editions": [
@@ -63446,6 +63310,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "34f51372b6e4d1a51129",
+      "date": "2026-12-01",
+      "compiledAt": "2026-11-30T09:33:48+09:00",
+      "cutoff": "2026-11-30T08:20:35+08:00",
+      "snapshotUrl": "publications/34f51372b6e4d1a51129/index.html",
+      "publishedAt": "2026-12-01T08:20:23+08:00"
+    },
     {
       "id": "99c167583a7941b4c4e5",
       "date": "2026-11-30",
