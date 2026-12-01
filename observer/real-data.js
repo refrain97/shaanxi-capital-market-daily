@@ -5,8 +5,8 @@ window.PROTOTYPE = {
     "prototype": false,
     "publicOutput": true,
     "production": {
-      "id": "2026-12-01-5586f251b98c",
-      "compiledAt": "2026-12-01T10:32:41+09:00",
+      "id": "2026-12-01-4fd826bd42ba",
+      "compiledAt": "2026-12-01T11:08:46+09:00",
       "cutoff": "2026-12-01T08:08:11+08:00",
       "windowStart": "2026-11-29",
       "windowEnd": "2026-12-01",
@@ -15,6 +15,7 @@ window.PROTOTYPE = {
       "coverageNote": "本轮仍有事项未完成研究或核查；来源覆盖存在缺口，不代表全量更新。区域来源有限；私募主体变化前后证据仍待核实。",
       "updateIds": [
         "production-73bb9b9f8c17c587a9716a4e",
+        "production-63133be6bbf5be68b60dcc74",
         "production-5d14a16bb8d987a1bdd970c3"
       ],
       "status": "public",
@@ -515,7 +516,9 @@ window.PROTOTYPE = {
       "production-6a1918a5f8934c67b12bf93e": "2026-11-11T08:44:59-08:00",
       "production-14c29cba564a73acf2a38207": "2026-11-11T08:44:59-08:00",
       "production-c15d2c0723270834d8aac9bc": "2026-11-11T08:51:23-08:00",
+      "production-11c655386b908de984238ce6": "2026-11-11T08:51:23-08:00",
       "production-2b899e0aa09b479a0ad0565e": "2026-11-11T08:53:00-08:00",
+      "production-59e7ea7accc1994f61d6da34": "2026-11-11T09:02:52-08:00",
       "production-2cf4c7721fa72be2a52cc59e": "2026-11-11T09:02:52-08:00",
       "production-05dad07686c56e48d95b411b": "2026-11-11T09:02:52-08:00",
       "production-92706b2e693459a8bbdc2cb1": "2026-11-11T09:06:50-08:00",
@@ -648,7 +651,8 @@ window.PROTOTYPE = {
       "production-3f38cd0a855e911279f80873": "2026-11-28T09:02:39+09:00",
       "production-332b2d5981a49dfbaa98d4d5": "2026-11-30T09:33:47+09:00",
       "production-5d14a16bb8d987a1bdd970c3": "2026-12-01T10:32:38+09:00",
-      "production-73bb9b9f8c17c587a9716a4e": "2026-12-01T10:32:38+09:00"
+      "production-73bb9b9f8c17c587a9716a4e": "2026-12-01T10:32:38+09:00",
+      "production-63133be6bbf5be68b60dcc74": "2026-12-01T11:08:45+09:00"
     },
     "readingPolicy": {
       "version": "listed-scope-20261019",
@@ -4091,12 +4095,33 @@ window.PROTOTYPE = {
           "level": "brief",
           "summary": "陕鼓动力2026年10月28日披露，公司第九届董事会第三十一次会议于10月26日审议通过2026年第三季度报告议案，表决结果为同意9票、反对0票、弃权0票。"
         },
+        "production-11c655386b908de984238ce6": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "陕西煤业2026年10月28日披露，公司第四届董事会第十次会议于10月27日以7票赞成、0票反对、0票弃权通过修订《关联交易管理制度》的议案。该议案尚需提交股东会审议。"
+        },
         "production-2b899e0aa09b479a0ad0565e": {
           "version": "listed-scope-20261019",
           "action": "其他",
           "group": "其他动态",
           "level": "brief",
           "summary": "东华工程科技股份有限公司于2026年10月28日披露2026年第三季度报告，该报告已于10月26日获第八届董事会第十九次会议审议通过，同意9票、反对0票、弃权0票。公司第三季度财务会计报告未经审计。"
+        },
+        "production-59e7ea7accc1994f61d6da34": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "陕西煤业2026年10月28日披露，10月27日董事会同意提名李冬为第四届董事会独立董事候选人，拟任提名委员会主任委员及战略（ESG管理）、安全健康与环保委员会委员。其任职资格和独立性尚需上海证券交易所审核无异议，议案尚需股东会审议，任期自股东会审议通过之日起至第四届董事会届满时止。"
+        },
+        "production-63133be6bbf5be68b60dcc74": {
+          "version": "listed-scope-20261019",
+          "action": "其他",
+          "group": "其他动态",
+          "level": "brief",
+          "summary": "陕西煤业2026年12月1日披露的临时股东会会议材料显示，独立董事候选人李冬的任职资格已通过上海证券交易所审查，选举议案已经第四届董事会第十次会议审议通过，尚待股东会审议。淡勇因连续担任公司独立董事满6年辞任，其辞任将在股东会选举产生新任独立董事后生效。"
         },
         "production-2cf4c7721fa72be2a52cc59e": {
           "version": "listed-scope-20261019",
@@ -4863,7 +4888,7 @@ window.PROTOTYPE = {
     },
     "shareStatus": {
       "status": "no_eligible_highlights",
-      "sourceEditionId": "2026-12-01-5586f251b98c",
+      "sourceEditionId": "2026-12-01-4fd826bd42ba",
       "selectionMode": "current"
     },
     "discoveryCoverage": {
@@ -27090,6 +27115,7 @@ window.PROTOTYPE = {
           "depth": "brief",
           "coverage": "当次事实核查；不要求全历史研究。",
           "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-12-01T09:38:32+08:00",
           "updatedAt": "2026-12-01T10:32:39+09:00",
           "compiledAt": "2026-12-01T10:32:39+09:00",
           "researchCutoff": "2026-12-01T08:08:11+08:00",
@@ -48732,6 +48758,52 @@ window.PROTOTYPE = {
       ]
     },
     {
+      "id": "production-event-6743701c9e99d4fdd3b9",
+      "objectId": "listed-601225-sh",
+      "type": "关联交易管理制度修订",
+      "topics": [
+        "公司治理",
+        "关联交易管理制度"
+      ],
+      "updates": [
+        {
+          "id": "production-11c655386b908de984238ce6",
+          "date": "2026-10-28",
+          "time": "",
+          "title": "董事会同意修订关联交易管理制度，尚需股东会审议",
+          "summary": "陕西煤业2026年10月28日披露，公司第四届董事会第十次会议于10月27日以7票赞成、0票反对、0票弃权通过修订《关联交易管理制度》的议案。该议案尚需提交股东会审议。",
+          "stage": "董事会审议通过，尚需提交股东会审议",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-11-12T01:01:34+08:00",
+          "updatedAt": "2026-11-11T08:51:23-08:00",
+          "compiledAt": "2026-11-11T08:51:23-08:00",
+          "researchCutoff": "2026-11-01T23:59:59+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "陕西煤业",
+          "version": "11c655386b908de984238ce67715f3b6596cef576ad60fe8bdaeb8a9718026ba",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "陕西煤业股份有限公司第四届董事会第十次会议决议公告",
+              "publisher": "陕西煤业股份有限公司",
+              "date": "2026-10-28",
+              "location": "物理第1页会议召开情况、第2页第5项议案；第3页落款日期为2026年10月27日",
+              "retrievedAt": "2026-11-05T08:06:33+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628005.PDF"
+            }
+          ],
+          "tables": []
+        }
+      ]
+    },
+    {
       "id": "production-event-f91861d5860aac86d6c4",
       "objectId": "listed-002140-sz",
       "type": "定期报告审议与披露",
@@ -48778,6 +48850,94 @@ window.PROTOTYPE = {
               "location": "物理第1页：报告名称；物理第11页：审计报告",
               "retrievedAt": "2026-11-05T08:08:08+08:00",
               "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628647.PDF"
+            }
+          ],
+          "tables": []
+        }
+      ]
+    },
+    {
+      "id": "production-event-a10ffa83fd14d1203c41",
+      "objectId": "listed-601225-sh",
+      "type": "独立董事更换",
+      "topics": [
+        "独立董事候选人提名",
+        "专门委员会任职安排"
+      ],
+      "updates": [
+        {
+          "id": "production-59e7ea7accc1994f61d6da34",
+          "date": "2026-10-28",
+          "time": "",
+          "title": "提名李冬为独立董事候选人",
+          "summary": "陕西煤业2026年10月28日披露，10月27日董事会同意提名李冬为第四届董事会独立董事候选人，拟任提名委员会主任委员及战略（ESG管理）、安全健康与环保委员会委员。其任职资格和独立性尚需上海证券交易所审核无异议，议案尚需股东会审议，任期自股东会审议通过之日起至第四届董事会届满时止。",
+          "stage": "董事会通过提名，尚需交易所审核无异议及股东会审议",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-11-12T01:16:24+08:00",
+          "updatedAt": "2026-11-11T09:02:52-08:00",
+          "compiledAt": "2026-11-11T09:02:52-08:00",
+          "researchCutoff": "2026-11-01T23:59:59+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "陕西煤业",
+          "version": "59e7ea7accc1994f61d6da347431ab34bd5aa13c258863f2015c6ebb8f7d0e00",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "陕西煤业股份有限公司关于更换独立董事及相关专门委员会委员的公告",
+              "publisher": "陕西煤业股份有限公司",
+              "date": "2026-10-28",
+              "location": "物理第1页提名及任职条件；第2页落款",
+              "retrievedAt": "2026-11-05T08:06:33+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628006.PDF"
+            },
+            {
+              "title": "陕西煤业股份有限公司第四届董事会第十次会议决议公告",
+              "publisher": "陕西煤业股份有限公司",
+              "date": "2026-10-28",
+              "location": "物理第1页会议召开情况及第1项议案",
+              "retrievedAt": "2026-11-05T08:06:33+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225628005.PDF"
+            }
+          ],
+          "tables": []
+        },
+        {
+          "id": "production-63133be6bbf5be68b60dcc74",
+          "date": "2026-12-01",
+          "time": "",
+          "title": "独立董事候选人李冬资格通过上交所审查，尚待股东会选举",
+          "summary": "陕西煤业2026年12月1日披露的临时股东会会议材料显示，独立董事候选人李冬的任职资格已通过上海证券交易所审查，选举议案已经第四届董事会第十次会议审议通过，尚待股东会审议。淡勇因连续担任公司独立董事满6年辞任，其辞任将在股东会选举产生新任独立董事后生效。",
+          "stage": "会议材料披露李冬独立董事资格已通过交易所审查，仍待股东会选举",
+          "depth": "brief",
+          "coverage": "当次事实核查；不要求全历史研究。",
+          "occurredAt": "详见本次动态与历史节点",
+          "updatedAt": "2026-12-01T11:08:45+09:00",
+          "compiledAt": "2026-12-01T11:08:45+09:00",
+          "researchCutoff": "2026-12-01T08:08:11+08:00",
+          "disclosureLabel": "资料披露",
+          "objectNameAtDisclosure": "陕西煤业",
+          "version": "63133be6bbf5be68b60dcc744476680e1f007549484f5f5161733a72f94c91f5",
+          "important": false,
+          "production": true,
+          "prototype": false,
+          "history": [],
+          "business": [],
+          "details": [],
+          "sources": [
+            {
+              "title": "陕西煤业2026年第一次临时股东会会议材料",
+              "publisher": "陕西煤业股份有限公司",
+              "date": "2026-12-01",
+              "location": "物理第21页，议案三《关于选举公司独立董事的议案》",
+              "retrievedAt": "2026-12-01T08:09:24+08:00",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696327.PDF"
             }
           ],
           "tables": []
@@ -57614,6 +57774,7 @@ window.PROTOTYPE = {
           "depth": "brief",
           "coverage": "当次事实核查；不要求全历史研究。",
           "occurredAt": "详见本次动态与历史节点",
+          "publishedAt": "2026-12-01T09:38:32+08:00",
           "updatedAt": "2026-12-01T10:32:38+09:00",
           "compiledAt": "2026-12-01T10:32:38+09:00",
           "researchCutoff": "2026-12-01T08:08:11+08:00",
@@ -63310,6 +63471,14 @@ window.PROTOTYPE = {
     }
   ],
   "publications": [
+    {
+      "id": "5326bbe654b562f818c8",
+      "date": "2026-12-01",
+      "compiledAt": "2026-12-01T10:32:41+09:00",
+      "cutoff": "2026-12-01T08:08:11+08:00",
+      "snapshotUrl": "publications/5326bbe654b562f818c8/index.html",
+      "publishedAt": "2026-12-01T09:38:32+08:00"
+    },
     {
       "id": "34f51372b6e4d1a51129",
       "date": "2026-12-01",
